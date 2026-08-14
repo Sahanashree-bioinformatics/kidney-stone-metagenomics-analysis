@@ -1,0 +1,11 @@
+Sample,Group
+SRR6303059,Kidney_Stone
+SRR6303060,Healthy
+SRR6303061,Healthy
+SRR6303062,Healthy
+SRR6303063,Kidney_Stone
+SRR6303064,Kidney_Stone
+SRR6303065,Kidney_Stone
+SRR6303066,Healthy
+SRR6303067,Kidney_Stone
+SRR6303068,Healthy

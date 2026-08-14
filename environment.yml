@@ -1,0 +1,27 @@
+name: metagenomics3
+channels:
+  - biobakery
+  - bioconda
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.9
+  - bowtie2=2.5.4
+  - sra-tools
+  - fastqc
+  - sickle-trim
+  - humann
+  - metaphlan
+  - pip
+  - pip:
+      - multiqc
+
+# Notes:
+# - MetaPhlAn was later upgraded to v4.1 in a separate environment (see below).
+# - To create the v4.1 environment instead:
+#     conda create -n metaphlan41 python=3.10 -y
+#     conda activate metaphlan41
+#     conda config --add channels defaults
+#     conda config --add channels bioconda
+#     conda config --add channels conda-forge
+#     conda install metaphlan=4.1 -y
